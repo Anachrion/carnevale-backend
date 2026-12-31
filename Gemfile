@@ -26,7 +26,7 @@ gem "devise"
 gem "devise-jwt"
 # Change history on the catalog, so backoffice edits can be traced and reverted (CARNEVALEB-81)
 # [https://github.com/paper-trail-gem/paper_trail]
-gem "paper_trail", "~> 17.0"
+gem "paper_trail", "~> 17.1"
 # Locale data for i18n: rails-i18n ships translations for ActiveModel/ActiveRecord validation
 # messages, dates, and number formats (the API surfaces validation errors verbatim to the Flutter
 # app, so these must be translated); devise-i18n does the same for Devise's auth messages.
@@ -51,7 +51,7 @@ gem "kamal", require: false
 gem "thruster", require: false
 
 # Use Active Storage variants [https://guides.rubyonrails.org/active_storage_overview.html#transforming-images]
-gem "image_processing", "~> 2.2"
+gem "image_processing", "~> 2.3"
 # image_processing 2.0 dropped its runtime dependency on the libvips binding, so declare it
 # explicitly; Active Storage's variant processor defaults to :vips and the catalog importer
 # calls `require "vips"` directly.
